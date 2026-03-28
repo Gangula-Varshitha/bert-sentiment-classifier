@@ -1,0 +1,13 @@
+# BERT Sentiment Classifier — Dependencies
+# Install with: pip install -r requirements.txt
+
+# HuggingFace stack
+transformers==4.44.2
+torch==2.4.0
+
+# API server
+fastapi==0.112.2
+uvicorn[standard]==0.30.6
+
+# Utilities
+pydantic==2.8.2
